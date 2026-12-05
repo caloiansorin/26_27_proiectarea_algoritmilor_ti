@@ -14,7 +14,7 @@ print("Lista nesortată:", numere)
 insertion_sort(numere)
 print("Lista sortată:", numere)
 
-# primul element il las pe prima pozitie, pentru ca presupun ca acolo e locul lui / fiind doar un element, nu am de unde stii daca e < / >
+# primul element il las pe prima pozitie, deoarece presupun ca acolo e locul lui / fiind doar un element, nu am de unde stii daca e < / >
 # iau cate un element pe rand si il inserez pe pozitia corecta
 # 6 1 3 9 0
 # 1 6 3 9 0
