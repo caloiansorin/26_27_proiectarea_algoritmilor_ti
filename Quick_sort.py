@@ -17,4 +17,6 @@ print("Lista sortata:", rezultat)
 
 # Se alege pivot de referinta (mijlos - in ex, dar se poate si primul sau ultimul element)
 # Pivotul se plaseaza la mijloc, iar elementele mai mici decat pivotul se plaseaza in stanga, iar cele mai mari in dreapta 
-#     I el <   II el < ....     pivot     I el >  II el > ....
+#     I el <   II el < ....     pivot     I el >  II el > .... 
+
+
