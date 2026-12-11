@@ -1,0 +1,28 @@
+def bucket_sort(lista):
+
+    n = len(lista)
+
+    # Cream bucket-urile
+    buckets = [[] for _ in range(n)]
+
+    # Distribuim numerele in bucket-uri
+    for numar in lista:
+        index = int(numar * n)
+        buckets[index].append(numar)
+
+    # Sortam fiecare bucket
+    for bucket in buckets:
+        bucket.sort()
+
+    # Unim toate bucket-urile
+    rezultat = []
+
+    for bucket in buckets:
+        rezultat.extend(bucket)
+
+    return rezultat
+
+
+numere = [0.42, 0.32, 0.75, 0.12, 0.89, 0.23]
+
+print(bucket_sort(numere))
