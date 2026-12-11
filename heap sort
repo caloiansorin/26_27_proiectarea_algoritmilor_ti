@@ -1,0 +1,36 @@
+def heap_sort(lista):
+    n = len(lista)
+
+    # Functie care reface proprietatea de Max Heap
+    def heapify(lista, n, i):
+        maxim = i
+        stanga = 2 * i + 1
+        dreapta = 2 * i + 2
+
+        if stanga < n and lista[stanga] > lista[maxim]:
+            maxim = stanga
+
+        if dreapta < n and lista[dreapta] > lista[maxim]:
+            maxim = dreapta
+
+        if maxim != i:
+            lista[i], lista[maxim] = lista[maxim], lista[i]
+
+            heapify(lista, n, maxim)
+
+    # Construim Max Heap
+    for i in range(n // 2 - 1, -1, -1):
+        heapify(lista, n, i)
+
+    # Mutam maximul la final
+    for i in range(n - 1, 0, -1):
+        lista[0], lista[i] = lista[i], lista[0]
+
+        heapify(lista, i, 0)
+
+    return lista
+
+
+numere = [4, 10, 3, 5, 1]
+
+print(heap_sort(numere))
