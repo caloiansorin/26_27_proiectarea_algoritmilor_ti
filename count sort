@@ -1,0 +1,24 @@
+def counting_sort(lista):
+
+    maxim = max(lista)
+
+    # Cream o lista pentru numararea aparitiilor
+    count = [0] * (maxim + 1)
+
+    # Numaram de cate ori apare fiecare numar
+    for numar in lista:
+        count[numar] += 1
+
+    # Refacem lista sortata
+    rezultat = []
+
+    for i in range(len(count)):
+        for j in range(count[i]):
+            rezultat.append(i)
+
+    return rezultat
+
+
+numere = [4, 2, 2, 8, 3, 3, 1]
+
+print(counting_sort(numere))
