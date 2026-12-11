@@ -1,0 +1,29 @@
+def radix_sort(lista):
+
+    maxim = max(lista)
+    pozitie = 1
+
+    while maxim // pozitie > 0:
+
+        # Cream 10 liste, pentru cifrele 0-9
+        bucket = [[] for _ in range(10)]
+
+        # Distribuim numerele dupa cifra curenta
+        for numar in lista:
+            cifra = (numar // pozitie) % 10
+            bucket[cifra].append(numar)
+
+        # Refacem lista in ordinea cifrelor
+        lista = []
+
+        for grup in bucket:
+            lista.extend(grup)
+
+        pozitie *= 10
+
+    return lista
+
+
+numere = [170, 45, 75, 90, 802, 24, 2, 66]
+
+print(radix_sort(numere))
