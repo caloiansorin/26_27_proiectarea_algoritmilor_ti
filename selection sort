@@ -1,0 +1,19 @@
+def selection_sort(lista):
+    n = len(lista)
+
+    for i in range(n):
+        poz_min = i
+
+        for j in range(i + 1, n):
+            if lista[j] < lista[poz_min]:
+                poz_min = j
+
+        lista[i], lista[poz_min] = lista[poz_min], lista[i]
+
+    return lista
+
+
+# Exemplu
+numere = [64, 25, 12, 22, 11]
+
+print(selection_sort(numere))
