@@ -1,0 +1,41 @@
+def merge_sort(lista):
+
+    # Daca lista are un singur element,
+    # inseamna ca este deja sortata
+    if len(lista) <= 1:
+        return lista
+
+    # Impartim lista in doua
+    mijloc = len(lista) // 2
+
+    stanga = lista[:mijloc]
+    dreapta = lista[mijloc:]
+
+    # Sortam fiecare jumatate
+    stanga = merge_sort(stanga)
+    dreapta = merge_sort(dreapta)
+
+    # Unim cele doua jumatati sortate
+    rezultat = []
+    i = 0
+    j = 0
+
+    while i < len(stanga) and j < len(dreapta):
+
+        if stanga[i] < dreapta[j]:
+            rezultat.append(stanga[i])
+            i += 1
+        else:
+            rezultat.append(dreapta[j])
+            j += 1
+
+    # Adaugam elementele ramase
+    rezultat.extend(stanga[i:])
+    rezultat.extend(dreapta[j:])
+
+    return rezultat
+
+
+numere = [8, 3, 5, 1, 9, 2]
+
+print(merge_sort(numere))
