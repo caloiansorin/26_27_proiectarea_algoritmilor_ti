@@ -11,8 +11,10 @@ Acest repository conține implementări în **Python** ale principalilor algorit
 5. **Counting Sort** – sortare prin numărare.
 6. **Bucket Sort** – sortare prin distribuire în compartimente.
 7. **Radix Sort** – sortare pe baza pozițiilor cifrelor.
-8. **Heap Sort** – sortare utilizând structura de date heap.
-9. **Tree Sort** – sortare prin arbori binari de căutare.
+8. **Flipping Sort (Pancake Sort)** – sortare prin răsturnarea prefixelor listei.
+9. **Heap Sort** – sortare utilizând structura de date heap.
+10. **Tree Sort** – sortare prin arbori binari de căutare.
+11. **Bubble Sort** – sortare prin compararea elementelor adiacente.
 
 
 ## Încărcarea lucrării pe GitHub
