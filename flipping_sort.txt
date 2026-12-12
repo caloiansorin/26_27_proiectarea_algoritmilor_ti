@@ -1,0 +1,52 @@
+FLIPPING/PANCAKE SORT
+
+#include <iostream>
+using namespace std;
+
+void flip(int arr[], int k) {
+    int left = 0;
+    int right = k;
+
+    while (left < right) {
+        swap(arr[left], arr[right]);
+        left++;
+        right--;
+    }
+}
+
+void flipSort(int arr[], int n) {
+
+    for (int currSize = n; currSize > 1; currSize--) {
+
+        int maxIndex = 0;
+
+        for (int i = 1; i < currSize; i++) {
+            if (arr[i] > arr[maxIndex])
+                maxIndex = i;
+        }
+
+        if (maxIndex == currSize - 1)
+            continue;
+
+        if (maxIndex != 0)
+            flip(arr, maxIndex);
+
+        flip(arr, currSize - 1);
+    }
+}
+
+int main() {
+
+    int arr[] = {23, 10, 20, 11, 12, 6, 7};
+
+    int n = sizeof(arr) / sizeof(arr[0]);
+
+    flipSort(arr, n);
+
+    cout << "Sorted array: ";
+
+    for (int i = 0; i < n; i++)
+        cout << arr[i] << " ";
+
+    return 0;
+}
