@@ -1,58 +1,31 @@
-# Proiectarea algoritmilor – Algoritmi de sortare
+# Metode de Sortare și Căutare — Proiectarea Algoritmilor (PA)
 
-Acest repository conține implementări în **Python** ale principalilor algoritmi de sortare, utilizate în cadrul disciplinei **Proiectarea algoritmilor**.
+Acest pachet conține implementările în Python ale metodelor de sortare și căutare studiate la seminar și laborator.
 
-## Algoritmi studiați
+## 1. Algoritmi de sortare (10 metode)
 
-1. **Merge Sort** – sortare prin interclasare.
-2. **Quick Sort** – sortare rapidă prin partiționare.
-3. **Insertion Sort** – sortare prin inserție.
-4. **Selection Sort** – sortare prin selecție.
-5. **Counting Sort** – sortare prin numărare.
-6. **Bucket Sort** – sortare prin distribuire în compartimente.
-7. **Radix Sort** – sortare pe baza pozițiilor cifrelor.
-8. **Heap Sort** – sortare utilizând structura de date heap.
-9. **Tree Sort** – sortare prin arbori binari de căutare.
+| Algoritm | Fișier | Complexitate timp (Medie) | Complexitate timp (Defavorabil) | Memorie |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bubble Sort** | `bubble_sort.py` | $O(n^2)$ | $O(n^2)$ | $O(1)$ |
+| **Selection Sort** | `selection_sort.py` | $O(n^2)$ | $O(n^2)$ | $O(1)$ |
+| **Insertion Sort** | `insertion_sort.py` | $O(n^2)$ | $O(n^2)$ | $O(1)$ |
+| **Merge Sort** | `merge_sort.py` | $O(n \log n)$ | $O(n \log n)$ | $O(n)$ |
+| **Quick Sort** | `quick_sort.py` | $O(n \log n)$ | $O(n^2)$ | $O(\log n)$ |
+| **Heap Sort** | `heap_sort.py` | $O(n \log n)$ | $O(n \log n)$ | $O(1)$ |
+| **Counting Sort** | `counting_sort.py` | $O(n + k)$ | $O(n + k)$ | $O(k)$ |
+| **Radix Sort** | `radix_sort.py` | $O(d \cdot (n + k))$ | $O(d \cdot (n + k))$ | $O(n + k)$ |
+| **Bucket Sort** | `bucket_sort.py` | $O(n + k)$ | $O(n^2)$ | $O(n + k)$ |
+| **Flipping (Pancake) Sort** | `flipping_sort.py` | $O(n^2)$ | $O(n^2)$ | $O(1)$ |
 
+## 2. Algoritmi de căutare (2 metode)
 
-## Încărcarea lucrării pe GitHub
+| Algoritm | Fișier | Condiție | Complexitate timp |
+| :--- | :--- | :--- | :--- |
+| **Căutare liniară (Linear Search)** | `linear_search.py` | Funcționează pe orice vector | $O(n)$ |
+| **Căutare binară (Binary Search)** | `binary_search.py` | Vectorul trebuie să fie sortat | $O(\log n)$ |
 
-Înlocuiește `Nume-Prenume` cu datele tale.
-
-### 1. Descarcă repository-ul și intră în folder
-
+## Mod de rulare
+Fiecare fișier poate fi rulat individual din terminal:
 ```bash
-git clone https://github.com/caloiansorin/26_27_proiectarea_algoritmilor_ti
-cd REPO
+python counting_sort.py
 ```
-
-### 2. Treci pe branch-ul tău
-
-Dacă branch-ul există deja:
-
-```bash
-git fetch origin
-git switch Nume-Prenume
-```
-
-Dacă trebuie să creezi un branch nou:
-
-```bash
-git switch -c Nume-Prenume
-```
-
-### 3. Adaugă și trimite modificările
-
-După ce ai salvat fișierele lucrării, rulează:
-
-```bash
-git add .
-git commit -m "Am adăugat rezolvarea"
-git push -u origin Nume-Prenume
-```
-
-**Atenție:** lucrează pe branch-ul tău. Nu încărca modificările pe `main`.
-
-La următoarele încărcări, repetă doar comenzile de la pasul 3.
-
-DE AICI O SA COMPLETEZ CAND AM CHEF
