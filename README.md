@@ -8,11 +8,12 @@ Acest repository conține implementări în **Python** ale principalilor algorit
 2. **Quick Sort** – sortare rapidă prin partiționare.
 3. **Insertion Sort** – sortare prin inserție.
 4. **Selection Sort** – sortare prin selecție.
-5. **Counting Sort** – sortare prin numărare.
-6. **Bucket Sort** – sortare prin distribuire în compartimente.
-7. **Radix Sort** – sortare pe baza pozițiilor cifrelor.
-8. **Heap Sort** – sortare utilizând structura de date heap.
-9. **Tree Sort** – sortare prin arbori binari de căutare.
+5. **Bubble Sort** – sortare prin interschimbarea elementelor vecine (metoda bulelor).
+6. **Counting Sort** – sortare prin numărare.
+7. **Bucket Sort** – sortare prin distribuire în compartimente.
+8. **Radix Sort** – sortare pe baza pozițiilor cifrelor.
+9. **Heap Sort** – sortare utilizând structura de date heap.
+10. **Tree Sort** – sortare prin arbori binari de căutare.
 
 ## Complexitatea algoritmilor
 
@@ -22,6 +23,7 @@ Acest repository conține implementări în **Python** ale principalilor algorit
 | Quick Sort | O(n log n) | O(n²) |
 | Insertion Sort | O(n²) | O(n²) |
 | Selection Sort | O(n²) | O(n²) |
+| Bubble Sort | O(n²) | O(n²) |
 | Counting Sort | O(n + k) | O(n + k) |
 | Bucket Sort | O(n + k) | O(n²) |
 | Radix Sort | O(d(n + k)) | O(d(n + k)) |
@@ -29,4 +31,3 @@ Acest repository conține implementări în **Python** ale principalilor algorit
 | Tree Sort (BST neechilibrat) | O(n log n) | O(n²) |
 
 Complexitățile pentru Bucket Sort și Radix Sort depind de implementare și de distribuția datelor.
-
